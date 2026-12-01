@@ -5,7 +5,7 @@ Static HTML for quadrupledynamics.com. The repository root is the site root. No 
 ## Deploy from GitHub
 
 1. In Hostinger hPanel, open **Websites**, choose **Manage site** for quadrupledynamics.com, then open **Advanced → Git**.
-2. Connect GitHub and grant Hostinger access to the `quadrupledynamics-site` repository.
+2. Connect GitHub and grant Hostinger access to the `qdynamics-site` repository.
 3. Select the repository, choose branch `main`, set the root directory to `public_html`, and click **Deploy**.
 4. In the Git overview, verify that **Auto-deployment** is on. If hPanel provides a webhook URL and asks you to add it manually, paste it into **GitHub → Repository Settings → Webhooks → Add webhook** and use the push event with any settings specified by Hostinger.
 
