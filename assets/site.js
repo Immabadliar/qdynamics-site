@@ -24,3 +24,15 @@ document.querySelector('.masthead').addEventListener('keydown', (event) => {
     menu.focus();
   }
 });
+
+if ('IntersectionObserver' in window) {
+  const observer = new IntersectionObserver((entries) => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      entry.target.classList.add('entered');
+      observer.unobserve(entry.target);
+    }
+  }, {rootMargin: '0px 0px -24px'});
+
+  document.querySelectorAll('.panel').forEach((panel) => observer.observe(panel));
+}

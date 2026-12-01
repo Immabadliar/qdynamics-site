@@ -77,3 +77,25 @@ footer p{margin-top:12px}
  .footer-grid{grid-template-columns:1.5fr 1fr 1fr}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.founders{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:24px;margin-bottom:32px}
+.founders .item{padding-bottom:0}
+@keyframes rise-in{
+ from{opacity:.65;transform:translateY(12px)}
+ to{opacity:1;transform:translateY(0)}
+}
+@media(prefers-reduced-motion:no-preference){
+ .masthead .nav{animation:rise-in .45s ease-out both}
+ .hero h1,.hero p,.hero .actions{animation:rise-in .55s cubic-bezier(.2,.7,.2,1) both}
+ .hero p{animation-delay:.08s}
+ .hero .actions{animation-delay:.15s}
+ .panel.entered{animation:rise-in .6s cubic-bezier(.2,.7,.2,1) both}
+ .button,.nav-links a{transition:background-color .18s ease,box-shadow .18s ease,transform .18s ease}
+ .button:hover{transform:translateY(-2px);box-shadow:0 5px 14px #243c6020}
+ details[open] p{animation:rise-in .24s ease-out both}
+}
+
+@media(min-width:760px){
+ .feature-groups .items{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
+ .feature-groups .item:last-child{padding-bottom:19px}
+}
