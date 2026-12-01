@@ -99,3 +99,15 @@ footer p{margin-top:12px}
  .feature-groups .items{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:32px}
  .feature-groups .item:last-child{padding-bottom:19px}
 }
+
+.signup-layout{display:grid;align-items:center;gap:clamp(24px,5vw,72px)}
+.signup-hero h1{font-size:clamp(2.65rem,5.6vw,5.15rem)}
+.signup-hero .waitlist{min-width:0;padding:clamp(20px,3vw,34px);background:#fbfcff;box-shadow:0 10px 36px #243c6014}
+.waitlist h2{font-size:clamp(1.65rem,3vw,2.6rem)}
+.hero .waitlist p{font-size:1rem;margin-top:10px}
+.hero .waitlist p.note{font-size:.875rem}
+.hero .waitlist h2+p{margin-top:10px}
+.signup-reminder{align-items:center}
+@media(min-width:900px){
+ .signup-layout{grid-template-columns:minmax(0,1.15fr) minmax(330px,1fr)}
+}
